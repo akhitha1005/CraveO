@@ -1,0 +1,6 @@
+{
+  "name": "CraveO",
+  "description": "Cravings Delivered to Your Doorstep — Full-stack online food delivery platform with Customer, Restaurant, Delivery Partner, and Admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
